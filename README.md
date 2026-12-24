@@ -4,6 +4,8 @@
 [![Standards: EN 1176 & ASTM F1487](https://img.shields.io/badge/Engineered_To-EN_1176_%7C_ASTM_F1487_%7C_GB%2FT_27689-0f4c81.svg)](https://www.sdplayground.com/en/quality/)
 [![Material: AISI 304 / 316](https://img.shields.io/badge/Material-AISI_304_%2F_316_Mill--Brushed-1e3a5f.svg)](https://www.sdplayground.com/en/products/stainless-steel-slides/)
 
+> **Documentation & Downloads**: **English (this page)** · [**Deutsch / DACH Engineering README (`DIN EN 1176`)**](README.de.md) · [**EN 1176-3 & ASTM F1487 Spec Reference**](docs/EN1176-ASTM-F1487-SPEC-REFERENCE.md) · [**Release `v1.0.0` All 6 ZIPs**](https://github.com/andosunw/stainless-slide-oem-cad/releases/tag/v1.0.0)
+
 Free, fabrication-safe **3D STEP (AP214), 2D DXF, and STL space-claim reference CAD models** for landscape architects, European Robinia / larch timber playground OEMs, shopping mall atrium designers, and custom multi-story residence or treehouse builders.
 
 Maintained by **[Zhejiang Sound Playground Equipment Co., Ltd. (Sound Play)](https://www.sdplayground.com/en/)** — direct custom stainless steel slide & non-power playground manufacturer in Wenzhou, China.
@@ -83,7 +85,6 @@ Every STEP model in this repository has been parametrically modeled and verified
 
 ![Universal Robinia Timber Tower Top Flange Interface (W 500 mm)](models/06-robinia-timber-flange-interface-w500/SoundPlay-Robinia-Timber-Flange-Interface-W500-AISI304_views.png)
 
-
 ---
 
 ## 4. Non-Production Disclaimer & Custom 72-Hour CAD Service
@@ -93,6 +94,8 @@ These files are simplified **non-production architectural space-claim and interf
 Need a custom drop height, spiral turn, multi-story through-wall flange, or itemized `10 / 50 / 100` pc FOB OEM quotation?
 - **Website & Online FOB Estimator**: https://www.sdplayground.com/en/
 - **OEM Timber Playground Slide Guide**: https://www.sdplayground.com/en/blog/oem-stainless-steel-slides-european-timber-playground-manufacturers/
+- **EN 1176-3 & ASTM F1487 Spec Reference**: [docs/EN1176-ASTM-F1487-SPEC-REFERENCE.md](docs/EN1176-ASTM-F1487-SPEC-REFERENCE.md)
+- **Deutsch / DACH README (`DIN EN 1176`)**: [README.de.md](README.de.md)
 - **Quality & 1:1 Trial Assembly**: https://www.sdplayground.com/en/quality/
 - **288-Page 2026 Full Catalog (Online Flipbook)**: https://online.fliphtml5.com/sdplayground/SoundPlay-2026-Full-Catalog-SP26/
 - **SketchUp 3D Warehouse Models**: https://3dwarehouse.sketchup.com/model/bdaa2014-e9c6-4590-a5ed-568490d9bfee/Sound-Play-Twin-Koi-Playground-with-Rope-Skybridge-3D-Concept
